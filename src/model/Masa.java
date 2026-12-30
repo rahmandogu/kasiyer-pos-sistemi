@@ -31,7 +31,7 @@ public class Masa {
         return Collections.unmodifiableList(siparisler);
     }
 
-    // Ayni urun masada zaten varsa yeni satir acmak yerine adedini artir
+    // Urun masada zaten ekliyse adedini artir
     public void siparisEkle(Urun urun, int adet) {
         for (Siparis s : siparisler) {
             if (s.getUrun().getId() == urun.getId()) {
